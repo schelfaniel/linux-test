@@ -1,0 +1,113 @@
+nohup: ignoring input
+Database tables created successfully!
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.2.88:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-439-145
+127.0.0.1 - - [10/Dec/2025 04:35:33] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+127.0.0.1 - - [10/Dec/2025 04:36:52] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:37:51] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:37:58] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:15] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+127.0.0.1 - - [10/Dec/2025 04:38:21] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:23] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:25] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:26] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:28] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:38:55] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:39:01] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:39:09] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:39:20] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:39:23] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:39:39] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:40:06] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:40:06] "GET /api/health HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:41:54] "GET /api/categories HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:45:30] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [10/Dec/2025 04:49:13] "GET /api/categories HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:49:40] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:49:44] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:49:45] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:50:02] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:50:03] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:50:06] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 04:50:32] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [10/Dec/2025 04:50:39] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [10/Dec/2025 04:50:55] "[31m[1mPOST /api/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [10/Dec/2025 04:53:41] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:01:41] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:17:51] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:18:21] "POST /api/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:18:23] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:18:25] "GET /api/categories HTTP/1.1" 200 -
+/workspaces/linux-test/backend/app.py:25: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [10/Dec/2025 05:19:58] "[35m[1mPOST /api/videos HTTP/1.1[0m" 201 -
+127.0.0.1 - - [10/Dec/2025 05:19:59] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:20:15] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:20:26] "GET /api/categories HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:20:28] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+ * Detected change in '/workspaces/linux-test/backend/routes/videos.py', reloading
+Database tables created successfully!
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-439-145
+ * Detected change in '/workspaces/linux-test/backend/routes/videos.py', reloading
+Database tables created successfully!
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-439-145
+ * Detected change in '/workspaces/linux-test/backend/routes/videos.py', reloading
+Database tables created successfully!
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-439-145
+ * Detected change in '/workspaces/linux-test/backend/routes/videos.py', reloading
+Database tables created successfully!
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-439-145
+127.0.0.1 - - [10/Dec/2025 05:24:15] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+/workspaces/linux-test/backend/app.py:25: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  return User.query.get(int(user_id))
+127.0.0.1 - - [10/Dec/2025 05:24:17] "GET /api/videos/1 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:24:17] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:24:17] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:24:18] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:24:19] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:36:30] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:36:32] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:36:35] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:36:37] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:41:04] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:41:07] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:41:08] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:41:09] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:44:17] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:44:18] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:44:20] "GET /api/videos/1 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:44:20] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:44:20] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:44:21] "[35m[1mGET /api/videos/1/stream HTTP/1.1[0m" 206 -
+127.0.0.1 - - [10/Dec/2025 05:44:23] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:44:24] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:45:32] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:45:43] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:45:57] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2025 05:45:58] "GET /api/videos?page=1&per_page=6 HTTP/1.1" 200 -
+ * Detected change in '/workspaces/linux-test/backend/db.py', reloading
+Database tables created successfully!
+ * Restarting with stat
+Traceback (most recent call last):
+  File "/workspaces/linux-test/backend/app.py", line 5, in <module>
+    from db import init_db, db
+  File "/workspaces/linux-test/backend/db.py", line 7
+    """Initialize database with the app"""
+                                       ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 10)
